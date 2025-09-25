@@ -1,0 +1,10 @@
+# Vercel Deployment Instructions
+
+1. Upload this project to a new GitHub repo.
+2. On Vercel, click 'New Project' and connect your repo.
+3. Settings:
+   - Build command: npm run build
+   - Output directory: build
+4. Deploy. Your site will be live on *.vercel.app.
+
+Node version is pinned to 18 via .vercel.json.
